@@ -1,0 +1,56 @@
+:root {
+  --maroon: #800000;
+  --ink: #222;
+  --muted: #666;
+  --rule: #e2e2e2;
+  --bg: #fdfdfb;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Source Sans Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+  font-size: 17px;
+}
+a { color: var(--maroon); text-decoration: none; border-bottom: 1px dotted var(--maroon); }
+a:hover { border-bottom-style: solid; }
+header.site {
+  background: var(--maroon);
+  color: #fff;
+  padding: 3.5rem 1.5rem 2.5rem;
+  text-align: center;
+}
+header.site h1 { margin: 0; font-size: 2.6rem; letter-spacing: .04em; font-weight: 600; }
+header.site p { margin: .5rem 0 0; font-size: 1.1rem; opacity: .92; }
+nav {
+  position: sticky; top: 0; z-index: 10;
+  background: #fff; border-bottom: 1px solid var(--rule);
+  text-align: center; padding: .6rem 1rem;
+}
+nav a { margin: 0 .8rem; border: none; color: var(--ink); font-size: .95rem; text-transform: uppercase; letter-spacing: .08em; }
+nav a:hover { color: var(--maroon); }
+main { max-width: 52rem; margin: 0 auto; padding: 1rem 1.5rem 4rem; }
+section { padding-top: 2.5rem; }
+h2 {
+  font-size: 1.4rem; text-transform: uppercase; letter-spacing: .1em;
+  color: var(--maroon); border-bottom: 2px solid var(--maroon);
+  padding-bottom: .3rem; margin-bottom: 1.2rem;
+}
+h3 { margin: 1.4rem 0 .2rem; font-size: 1.1rem; }
+.meta { color: var(--muted); font-size: .95rem; margin: 0 0 .4rem; }
+ul { padding-left: 1.2rem; }
+li { margin-bottom: .35rem; }
+.entry { margin-bottom: 1.2rem; }
+.when { float: right; color: var(--muted); font-size: .95rem; margin-left: 1rem; }
+.intro { display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: flex-start; }
+.intro > div { flex: 1 1 22rem; }
+.links a { margin-right: 1rem; }
+footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 2rem 1rem; border-top: 1px solid var(--rule); }
+@media (max-width: 600px) {
+  header.site h1 { font-size: 2rem; }
+  .when { float: none; display: block; margin: 0; }
+  nav a { display: inline-block; margin: .2rem .5rem; }
+}
